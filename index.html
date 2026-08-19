@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House-Hotel | Refuge d'Exception</title>
+  
+  <!-- Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Icônes FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">House-Hotel</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#accueil" class="active">Accueil</a></li>
+        <li><a href="#espaces">Nos Espaces</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#reservation" class="btn-nav">Réserver</a>
+  </header>
+
+  <!-- Hero / Accueil -->
+  <section id="accueil" class="hero">
+    <div class="hero-content">
+      <span class="subtitle">Bienvenue à House-Hotel</span>
+      <h1>Un lieu unique, pour un séjour d'exception</h1>
+      <p>Évasion et confort au cœur de la nature. Un refuge haut de gamme pensé pour votre sérénité et vos moments inoubliables.</p>
+      <a href="#espaces" class="btn-primary">Découvrir le domaine</a>
+    </div>
+  </section>
+
+  <!-- Présentation des Espaces -->
+  <section id="espaces" class="section">
+    <div class="container">
+      <h2 class="section-title">Découvrez nos espaces</h2>
+      <p class="section-subtitle">Chaque coin a été conçu pour allier luxe, nature et sérénité.</p>
+
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="card-body">
+            <h3>Côté Chambre</h3>
+            <p>Espaces nuit douillets avec vue panoramique sur la forêt et literie haut de gamme.</p>
+            <a href="#" class="card-link">Voir la chambre <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="card-body">
+            <h3>Côté Cuisine</h3>
+            <p>Cuisine moderne et entièrement équipée pour vos repas en toute autonomie.</p>
+            <a href="#" class="card-link">Voir la cuisine <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="card-body">
+            <h3>Côté Salon</h3>
+            <p>Espace de détente chaleureux, idéal pour se retrouver après une journée au grand air.</p>
+            <a href="#" class="card-link">Voir le salon <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Équipements / Services -->
+  <section class="services-section">
+    <div class="container">
+      <h2 class="section-title light">Et tant à découvrir...</h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <i class="fa-solid fa-water-ladder"></i>
+          <h3>Piscine & Jacuzzi</h3>
+          <p>Espaces de détente privatifs pour des moments d'apaisement absolu.</p>
+        </div>
+        <div class="service-item">
+          <i class="fa-solid fa-water"></i>
+          <h3>Vue panoramique</h3>
+          <p>Profitez d'un cadre exceptionnel entre mer et nature préservée.</p>
+        </div>
+        <div class="service-item">
+          <i class="fa-solid fa-tree"></i>
+          <h3>Grands espaces libres</h3>
+          <p>Un grand domaine privé pour vous ressourcer en toute tranquillité.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <div class="contact-info">
+        <h2>Contactez-nous</h2>
+        <p>Une question concernant votre réservation ou un besoin spécifique ? Écrivez-nous, nous vous répondons rapidement.</p>
+      </div>
+
+      <form class="contact-form" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <label for="name">Nom complet</label>
+          <input type="text" id="name" placeholder="Votre nom" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Adresse email</label>
+          <input type="email" id="email" placeholder="votre@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Votre message</label>
+          <textarea id="message" rows="5" placeholder="Comment pouvons-nous vous aider ?" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width">Envoyer le message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 House-Hotel. Tous droits réservés.</p>
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
